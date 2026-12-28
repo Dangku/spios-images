@@ -17,6 +17,7 @@ Newest first. The releases of each batch are tagged on the commit that records t
 
 | Date | Board | Armbian release | Yocto release |
 | --- | --- | --- | --- |
+| 2026-12-28 | Banana Pi BPI-AI2N | [bpi-ai2n-armbian-20261228](https://github.com/Dangku/spios-images/releases/tag/bpi-ai2n-armbian-20261228) | [bpi-ai2n-yocto-20261228](https://github.com/Dangku/spios-images/releases/tag/bpi-ai2n-yocto-20261228) |
 | 2026-12-12 | Banana Pi BPI-AI2H | [bpi-ai2h-armbian-20261212](https://github.com/Dangku/spios-images/releases/tag/bpi-ai2h-armbian-20261212) | [bpi-ai2h-yocto-20261212](https://github.com/Dangku/spios-images/releases/tag/bpi-ai2h-yocto-20261212) |
 | 2026-12-12 | Banana Pi BPI-AI2N | [bpi-ai2n-armbian-20261212](https://github.com/Dangku/spios-images/releases/tag/bpi-ai2n-armbian-20261212) | [bpi-ai2n-yocto-20261212](https://github.com/Dangku/spios-images/releases/tag/bpi-ai2n-yocto-20261212) |
 | 2026-12-09 | Banana Pi BPI-AI2H | [bpi-ai2h-armbian-20261209](https://github.com/Dangku/spios-images/releases/tag/bpi-ai2h-armbian-20261209) | [bpi-ai2h-yocto-20261209](https://github.com/Dangku/spios-images/releases/tag/bpi-ai2h-yocto-20261209) |
